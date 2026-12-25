@@ -1,0 +1,121 @@
+{
+  "username": "haidang1603",
+  "shortName": "HAIDANG",
+  "displayName": "Hải Đăng",
+  "role": "Developer building web apps, tools & clean UI",
+  "location": "Vietnam",
+  "theme": {
+    "light": {
+      "card": "#F3FBF5",
+      "border": "#CEE8D5",
+      "text": "#0D2014",
+      "muted": "#547360",
+      "squares": ["#E0EFE4", "#9BE9A8", "#40C463", "#1A9E47", "#0E6B2F"],
+      "avatar": ["#E0EFE4", "#C3E8CB", "#8ED89E", "#52BC6C", "#239A46", "#116B2D", "#0A3A1A"]
+    },
+    "dark": {
+      "card": "#08110B",
+      "border": "#193022",
+      "text": "#EFFAF2",
+      "muted": "#80A68E",
+      "squares": ["#122218", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "avatar": ["#122218", "#0E3B23", "#115C31", "#1B823E", "#26A641", "#39D353", "#86F09B"]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building web apps & sharpening full-stack skills",
+      "date": "today"
+    },
+    {
+      "message": "learn: diving deeper into TypeScript, React & Next.js",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched Portfolio, Math12Pro & Hanzigo",
+      "date": "last month"
+    },
+    {
+      "message": "init: started shipping public repos on GitHub",
+      "date": "2026-05"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/haidang1603/Portfolio",
+      "description": "Personal portfolio site crafted with TypeScript.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["web", "portfolio", "ui"]
+    },
+    {
+      "name": "Hanzigo",
+      "url": "https://github.com/haidang1603/Hanzigo",
+      "description": "JavaScript web application for interactive learning.",
+      "language": "JavaScript",
+      "langColor": "#F1E05A",
+      "tags": ["javascript", "app", "web"]
+    },
+    {
+      "name": "Math12Pro",
+      "url": "https://github.com/haidang1603/Math12Pro",
+      "description": "TypeScript study tool designed for Grade 12 Math.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["education", "math", "typescript"]
+    },
+    {
+      "name": "SmartCRM",
+      "url": "https://github.com/haidang1603/SmartCRM",
+      "description": "Java-based CRM system for managing customers.",
+      "language": "Java",
+      "langColor": "#B07219",
+      "tags": ["java", "crm", "backend"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@h.dawg_1603",
+      "url": "https://www.instagram.com/h.dawg_1603/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@haidang1603",
+      "url": "https://github.com/haidang1603",
+      "icon": "github"
+    },
+    {
+      "name": "Portfolio",
+      "handle": "haidang1603/Portfolio",
+      "url": "https://github.com/haidang1603/Portfolio",
+      "icon": "globe"
+    },
+    {
+      "name": "Email",
+      "handle": "lehaidang16032006",
+      "url": "mailto:lehaidang16032006@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
